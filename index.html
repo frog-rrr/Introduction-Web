@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>個人自我介紹</title>
+    <style>
+        /* 基礎設定 */
+        :root {
+            --primary-color: #2563eb;
+            --text-dark: #1f2937;
+            --text-light: #6b7280;
+            --bg-gray: #f3f4f6;
+        }
+
+        body {
+            font-family: "Microsoft JhengHei", "PingFang TC", sans-serif;
+            margin: 0;
+            padding: 0;
+            color: var(--text-dark);
+            line-height: 1.6;
+            background-color: #ffffff;
+        }
+
+        /* 導航欄 */
+        nav {
+            background: white;
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--primary-color);
+        }
+
+        /* 主視覺區 */
+        .hero {
+            padding: 100px 10%;
+            background: linear-gradient(135deg, #eff6ff 0%, #dbeafe 100%);
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            color: var(--text-light);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* 內容區塊 */
+        section {
+            padding: 60px 10%;
+        }
+
+        h2 {
+            border-left: 5px solid var(--primary-color);
+            padding-left: 15px;
+            margin-bottom: 30px;
+        }
+
+        /* 技能標籤 */
+        .skills-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .skill-card {
+            background: var(--bg-gray);
+            padding: 10px 20px;
+            border-radius: 50px;
+            font-size: 0.95rem;
+            font-weight: 500;
+        }
+
+        /* 聯絡資訊 */
+        .contact-info {
+            background: var(--text-dark);
+            color: white;
+            text-align: center;
+            padding: 40px 10%;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            font-size: 0.8rem;
+            color: var(--text-light);
+        }
+
+        /* 響應式調整 */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2rem; }
+            section { padding: 40px 5%; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">PORTFOLIO</div>
+    </nav>
+
+    <header class="hero">
+        <h1>你好，我是李念恩</h1>
+        <p>專注於前端開發與使用者體驗，熱衷於將創意轉化為程式碼。</p>
+    </header>
+
+    <section id="about">
+        <h2>關於我</h2>
+        <p>目前就讀於靜宜大學、沒有實習經驗。</p>
+    </section>
+
+    <section id="skills">
+        <h2>核心技能</h2>
+        <div class="skills-container">
+            <div class="skill-card">HTML / CSS</div>
+            <div class="skill-card">JavaScript</div>
+            <div class="skill-card">UI 設計</div>
+            <div class="skill-card">專案管理</div>
+            <div class="skill-card">Git 版本控制</div>
+        </div>
+    </section>
+
+    <section class="contact-info">
+        <h2>與我聯絡</h2>
+        <p>如果你對我的作品感興趣，歡迎透過以下方式聯繫我：</p>
+        <p>Email: my@email.com</p>
+    </section>
+
+    <footer>
+        &copy; 2026 李念恩. All Rights Reserved.
+    </footer>
+
+</body>
+</html>
